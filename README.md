@@ -13,4 +13,4 @@ I spend most of my time thinking about and building AI-native applications: voic
 
 ## Tech I work with
 
-TypeScript · Next.js · OpenAI API · Snowflake · AWS · Salesforce · Shopify
+TypeScript · Next.js · OpenAI · Anthropic · Gemini · Snowflake · AWS · Salesforce · Shopify
