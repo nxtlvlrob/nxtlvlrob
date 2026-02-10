@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hey, I'm Rob 👋
 
-<!--
-**nxtlvlrob/nxtlvlrob** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CTO & Co-Founder of Comet CX — a Sydney consultancy delivering CRM, data, and AI programs for great Aussie companies.
 
-Here are some ideas to get you started:
+I spend most of my time thinking about and building AI-native applications: voice interfaces, agentic systems and intelligent automation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm working on
+
+- **CommitFlow** — Voice-native CRM execution layer built on OpenAI Realtime API + Agents SDK
+- **AI Sales Coaching Platform** — White Label, multi-tenant coaching platform: meeting transcription → GPT prompt chains → coaching scorecards
+- **Agent Framework** — Autonomous agent architecture with pluggable knowledge and SaaS boilerplate
+- **AI Storybox** — Raspberry Pi auto-generated stories with images, text, and TTS
+
+## Tech I work with
+
+TypeScript · Next.js · OpenAI API · Snowflake · AWS · Salesforce · Shopify
