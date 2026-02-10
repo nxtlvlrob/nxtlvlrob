@@ -1,6 +1,6 @@
 # Hey, I'm Rob 👋
 
-CTO & Co-Founder of Comet CX — a Sydney consultancy delivering CRM, data, and AI programs for great Aussie companies.
+CTO & Co-Founder of [Comet CX](https://comet.cx/) — a Sydney consultancy delivering CRM, data, and AI programs for great Aussie companies.
 
 I spend most of my time thinking about and building AI-native applications: voice interfaces, agentic systems and intelligent automation.
 
